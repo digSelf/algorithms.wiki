@@ -1,1 +1,2 @@
-# leetcode刷题记录
+# leetcode题目分类
+* [Trie前缀树]()
